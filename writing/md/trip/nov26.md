@@ -16,5 +16,4 @@ We moved in to the Rotorua Family Resort, an inexpensive but very clean place fo
 
 That night we had dinner at Mitzi Māori Village where we saw several demonstrations of historic Māori culture including a boat of warriors paddling through the bush, and a variety of war dances, songs and combat simulations that were very well done. Dinner was lots of smoked meats (cooked in the ground), potatoes, and other vegetables (not much green). We saw a few glow worms on a walk at the end of the night.
 
-[Mon Nov 25](./nov25.md)
-[Mon Nov 27](./nov27.md)
+[Wed Nov 25](./nov25.md) - [Fri Nov 27](./nov27.md)

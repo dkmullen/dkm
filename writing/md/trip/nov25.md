@@ -16,5 +16,4 @@ Hobbiton is probably most interesting to Tolkien fans but a few thousand of thos
 
 In the late afternoon we drove to Tauranga to stay at the home of Allison and Malcom. We were joined by Allison’s parents Graham and Joy. Great meal and conversation and lots of photos from the old days of Cindy, Allison, and Catherine.
 
-[Mon Nov 24](./nov24.md)
-[Mon Nov 26](./nov26.md)
+[Tue Nov 24](./nov24.md) - [Thur Nov 26](./nov26.md)

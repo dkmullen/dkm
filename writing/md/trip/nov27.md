@@ -1,6 +1,6 @@
 Dennis Mullen
 
-Hamurana, Rotorua, and Mitzi Māori Village
+To the ski lodge
 
 ---
 
@@ -20,5 +20,5 @@ We stayed at one of the club’s lodges, a dorm and bunk style arrangement with 
 
 The skies were cloudy all day, but after bedtime I awoke around midnight and saw stars through the window so I went outside and enjoyed a clear, wonderful starry sky, including upside down Orion.
 
-[Mon Nov 26](./nov26.md)
-[Mon Nov 28](./nov28.md)
+[Thur Nov 26](./nov26.md)
+[Sat Nov 28](./nov28.md)

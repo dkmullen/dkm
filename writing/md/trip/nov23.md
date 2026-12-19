@@ -14,5 +14,4 @@ Later we went for supplies to PAK'nSAVE, a New Zealand grocery warehouse. Many s
 
 In the early evening we went for a really nice walk with everyone. Climbed to the top of Pigeon Mt, a high half-hill (half because of quarrying in earlier times took away part of the mountain, leaving a sheer drop of nearly a hundred feet to a neighborhood below). The mountain is a good place to look around at the city, and we had a beautiful view of Catherine and Damon’s part of Auckland and out to the ocean.
 
-[Mon Nov 21-22](./nov21-22.md)
-[Mon Nov 24](./nov24.md)
+[Sat/Sun Nov 21-22](./nov21-22.md) - [Tue Nov 24](./nov24.md)
