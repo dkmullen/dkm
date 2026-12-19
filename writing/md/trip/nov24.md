@@ -19,3 +19,4 @@ In the meantime Damon and Catherine and Brad and Esther took a nice trip on Damo
 We met up back home that night for fish and chips.
 
 [Mon Nov 23](./nov23.md)
+[Mon Nov 25](./nov25.md)
