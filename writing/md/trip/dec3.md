@@ -20,4 +20,4 @@ Pancake Rocks, a very large rock formation made up of layers of sediment and flo
 
 We finished the evening with the Parishes at a local restaurant that was pretty nice.
 
-[Wed Dec 2](./dec2.md) - [Fr[] Dec 4](./dec4.md)
+[Wed Dec 2](./dec2.md) - [Fri Dec 4](./dec4.md)
