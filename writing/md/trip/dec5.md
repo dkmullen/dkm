@@ -1,10 +1,10 @@
-Hokitika, Wildlife Centre
+Detour, Lake Matheson. Back to Hokitika
 
 ---
 
 **Sat Dec 5**
 
-Another rainy day (mostly). Also we woke up to find that our two hour drive for the day had turned into a nine hour drive due to a rock slide on our intended route (Haas pass?). This resulted in a change of plans including booking a different B & B. 
+Another rainy day (mostly). Also we woke up to find that our two hour drive for the day had turned into a nine hour drive due to a rock slide on our intended route (Haast Pass). This resulted in a change of plans including booking a different B & B. 
 
 As a result, we enjoyed a really beautiful walk around Lake Matheson. It wasn’t a good day for the lake’s famous reflection of the surrounding mountains but otherwise it was great. Even the surrounding pasture land was gorgeous. 
 
