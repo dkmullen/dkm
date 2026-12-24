@@ -12,7 +12,4 @@ We then went back to Hokitika for a while (got pictures of the driftwood sign) a
 
 Catherine and Damon made us some fine butter chicken. 
 
-<h1>Hello</h1><img src=x onerror="alert(1)">
-
-
 [Fri Dec 4](./dec4.md) - [Sun Dec 6](./dec6.md)
