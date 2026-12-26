@@ -14,7 +14,7 @@ Before we left Larnach, we ate a snack in the attached cafe where we had a fanta
 
 On the way back to Dunedin, we decided to take “the high road" which (like the castle) sits atop the ridge of the Otago Peninsula, and thus we were treated to some stunning overlooks of Dunedin and the surrounding area.
 
-We then spent most of the day driving north toward Christchurch. Along the way, we stopped at Steampunk HQ in Oamaru, which is an “interesting collection of retro-futuristic sci-fi art, movies, sculpture and sound” [according to their website] (https://www.steampunkoamaru.co.nz). It’s an impressive labor of love.
+We then spent most of the day driving north toward Christchurch. Along the way, we stopped at Steampunk HQ in Oamaru, which is an “interesting collection of retro-futuristic sci-fi art, movies, sculpture and sound” [according to their website](https://www.steampunkoamaru.co.nz). It’s an impressive labor of love.
 
 As evening approached we went on to the house of Cindy’s friend John, who lives in Diamond Harbour near Christchurch. His house has an amazing view of the harbour and surrounding area. John fed us a nice lamb roast and we talked politics (New Zealand and American) till bedtime. 
 
